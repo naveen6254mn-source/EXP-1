@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:NAVEEN M** |  | **Reg. No.:212225230197** |  |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
